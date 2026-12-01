@@ -1,4 +1,4 @@
-# API RESTAurant
+# API Restaurant
 
 API REST desenvolvida para gerenciar operações básicas de um restaurante, incluindo produtos, mesas, sessões de atendimento e pedidos.
 
@@ -147,4 +147,4 @@ src/
 
 Desenvolvido por **Lázaro Messias**.
 
-[GitHub](https://github.com/Lazaro277)
+[Linkedin](https://www.linkedin.com/in/lazaro-messias)
