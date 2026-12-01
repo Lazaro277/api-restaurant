@@ -1,0 +1,355 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: API Restaurant
+meta:
+  id: wrk_cf953a856149448daf0adda504c5e824
+  created: 1796146788471
+  modified: 1796146788471
+  description: ""
+collection:
+  - name: Products
+    meta:
+      id: fld_609fd1b3ef5c480f914a13d53b3776f9
+      created: 1796147659130
+      modified: 1796147749269
+      sortKey: -1796147659131
+      description: ""
+    children:
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Index
+        meta:
+          id: req_7167f467befb4ce68d701920b8804e98
+          created: 1796147774185
+          modified: 1796165294679
+          isPrivate: false
+          description: ""
+          sortKey: -1796147774185
+        method: GET
+        parameters:
+          - name: name
+            value: sor
+            description: ""
+            disabled: true
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Create
+        meta:
+          id: req_7f5746a9dad948afa34a0c0d5dc5d081
+          created: 1796151855920
+          modified: 1796165223590
+          isPrivate: false
+          description: ""
+          sortKey: -1796128233892
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Sorvete de uva",
+            	"price": 7
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}/84"
+        name: Update
+        meta:
+          id: req_9cc055c399e74a8ca0549349f7530539
+          created: 1796153497803
+          modified: 1796165270765
+          isPrivate: false
+          description: ""
+          sortKey: -1796108693599
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Sorvete de uva",
+            	"price": 7.9
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}/84"
+        name: Remove
+        meta:
+          id: req_62a13c195722472e9f6f110688ceac2c
+          created: 1796154752206
+          modified: 1796165284042
+          isPrivate: false
+          description: ""
+          sortKey: -1796069613013
+        method: DELETE
+        parameters:
+          - name: name
+            value: exe
+            description: ""
+            disabled: true
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        RESOURCE: products
+  - name: Tables
+    meta:
+      id: fld_636511b57b8045938d8a8336a7fd7bcc
+      created: 1796156061605
+      modified: 1796156092527
+      sortKey: -1796156061605
+      description: ""
+    children:
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Index
+        meta:
+          id: req_ebf3373e06dd433ba14009962c645065
+          created: 1796156107275
+          modified: 1796156126344
+          isPrivate: false
+          description: ""
+          sortKey: -1796156107275
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        RESOURCE: tables
+  - name: Tables Sessions
+    meta:
+      id: fld_5a420493e4484b56bfb0abd248f6fff9
+      created: 1796157242210
+      modified: 1796157278956
+      sortKey: -1796157242210
+      description: ""
+    children:
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Open
+        meta:
+          id: req_ce94f86764934e05b39815cf2ad0b453
+          created: 1796157285187
+          modified: 1796165139698
+          isPrivate: false
+          description: ""
+          sortKey: -1796157285187
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"table_id": 11
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Index
+        meta:
+          id: req_e0f164f071be4d5caedd49d0ba150b5a
+          created: 1796160610681
+          modified: 1796160640393
+          isPrivate: false
+          description: ""
+          sortKey: -1796156696231
+        method: GET
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}/6"
+        name: Close
+        meta:
+          id: req_ee39dda33e3b46fa88c9f1f45eaf6409
+          created: 1796160844738
+          modified: 1796165468820
+          isPrivate: false
+          description: ""
+          sortKey: -1796156990709
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        RESOURCE: tables-sessions
+  - name: Orders
+    meta:
+      id: fld_ad87000ca4d945b6a80b744b23ff5693
+      created: 1796161953130
+      modified: 1796161999666
+      sortKey: -1796161953130
+      description: ""
+    children:
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Create
+        meta:
+          id: req_f1f58a32d9044b629edb91e671b4ff0d
+          created: 1796162009833
+          modified: 1796165444368
+          isPrivate: false
+          description: ""
+          sortKey: -1796162009833
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"table_session_id": 6,
+            		"product_id": 61,
+            		"quantity": 1
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}/table-session/6"
+        name: Index by table session
+        meta:
+          id: req_18c44ebdcbce4151a9d79a41ffd4ff6d
+          created: 1796163522897
+          modified: 1796165375377
+          isPrivate: false
+          description: ""
+          sortKey: -1796159647510
+        method: GET
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}/table-session/6/total"
+        name: Show by table session
+        meta:
+          id: req_c5cd6e4c5e2d4a3182dcf96a14849b72
+          created: 1796164217912
+          modified: 1796165392260
+          isPrivate: false
+          description: ""
+          sortKey: -1796158466348.5
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"table_session_id": 2,
+            		"product_id": 77,
+            		"quantity": 2
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        RESOURCE: orders
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_cfc0f608160c58c2be78421413b616804105a063
+    created: 1796146788485
+    modified: 1796146788485
+environments:
+  name: Base Environment
+  meta:
+    id: env_cfc0f608160c58c2be78421413b616804105a063
+    created: 1796146788478
+    modified: 1796147504122
+    isPrivate: false
+  subEnvironments:
+    - name: Dev
+      meta:
+        id: env_f907cc8224b04bc6a3854d88af57c4c3
+        created: 1796147472839
+        modified: 1796147585280
+        isPrivate: false
+        sortKey: 1796147472839
+      data:
+        "":
+          BASE_URL: localhost:3333
+      color: "#32f40b"
